@@ -1,15 +1,15 @@
 ## UC1: Enter Meal Plans
 
-* FR 1.1: Application can calculate total nutritional values.
-* FR 1.2: Application can organize and save recipes.
-* NFR 1.1: Display meal plans ideas within a few seconds.
+* [FR 1.1: Application can calculate total nutritional values.](https://github.com/damong31/CS690-FinalProject/issues/1#issue-3951111540)
+* [FR 1.2: Application can organize and save recipes.](https://github.com/damong31/CS690-FinalProject/issues/2#issue-3951118516)
+* [NFR 1.1: Display meal plans ideas within a few seconds.](https://github.com/damong31/CS690-FinalProject/issues/3#issue-3951123031)
 
 ## UC2: Make Grocery List
 
-* FR 2.1: Make a grocery list based on entered meals.
-* NFR 2.1: Grocery list displays within a few seconds.
+* [FR 2.1: Make a grocery list based on entered meals.](https://github.com/damong31/CS690-FinalProject/issues/4#issue-3951128199)
+* [NFR 2.1: Grocery list displays within a few seconds.](https://github.com/damong31/CS690-FinalProject/issues/5#issue-3951129819)
 
 ## UC3: Record Nutrients of Meal Plans
 
-* FR 3.1: Application can calculate total calories and macros for every meal.
-* NFR 3.1: Macro and calorie calculations must return totals within a few seconds.
+* [FR 3.1: Application can calculate total calories and macros for every meal.](https://github.com/damong31/CS690-FinalProject/issues/6#issue-3951131661)
+* [NFR 3.1: Macro and calorie calculations must return totals within a few seconds.](https://github.com/damong31/CS690-FinalProject/issues/7#issue-3951134753)
