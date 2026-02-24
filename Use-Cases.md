@@ -23,3 +23,7 @@
 
 * FR5.1: The software will calculate weekly average intake.
 * FR5.2: Software can export progress reports.
+
+## Prototype
+
+[LINK](https://github.com/damong31/CS690-FinalProject/wiki/Prototype)
