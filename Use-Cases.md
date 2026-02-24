@@ -8,6 +8,7 @@
 
 * [FR 2.1: Make a grocery list based on entered meals.](https://github.com/damong31/CS690-FinalProject/issues/4#issue-3951128199)
 * [NFR 2.1: Grocery list displays within a few seconds.](https://github.com/damong31/CS690-FinalProject/issues/5#issue-3951129819)
+* [NFR 2.2: List must be accessible offline.](https://github.com/damong31/CS690-FinalProject/issues/8)
 
 ## UC3: Record Nutrients of Meal Plans
 
@@ -16,13 +17,13 @@
 
 ## UC4: Organize and View Recipes
 
-* FR4.1: Software allow users to create recipes.
-* FR4.2: The application allows editing recipe ingredients.
+* [FR 4.1: Software allow users to create recipes.](https://github.com/damong31/CS690-FinalProject/issues/9)
+* [FR 4.2: The application allows editing recipe ingredients.]()
 
 ## UC5: Track Progress Toward Fitness Goals
 
-* FR5.1: The software will calculate weekly average intake.
-* FR5.2: Software can export progress reports.
+* [FR 5.1: The software will calculate weekly average intake.]()
+* [FR 5.2: Software can export progress reports.]()
 
 ## Prototype
 
