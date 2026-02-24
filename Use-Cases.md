@@ -32,3 +32,7 @@
 ## Constraints
 
 [LINK](https://github.com/damong31/CS690-FinalProject/wiki/Constraints)
+
+## Prioritization
+
+[LINK](https://github.com/damong31/CS690-FinalProject/wiki/Prioritization)
