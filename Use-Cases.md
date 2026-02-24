@@ -27,3 +27,7 @@
 ## Prototype
 
 [LINK](https://github.com/damong31/CS690-FinalProject/wiki/Prototype)
+
+## Constraints
+
+[LINK](https://github.com/damong31/CS690-FinalProject/wiki/Constraints)
