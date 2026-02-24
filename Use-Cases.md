@@ -18,12 +18,12 @@
 ## UC4: Organize and View Recipes
 
 * [FR 4.1: Software allow users to create recipes.](https://github.com/damong31/CS690-FinalProject/issues/9)
-* [FR 4.2: The application allows editing recipe ingredients.]()
+* [FR 4.2: The application allows editing recipe ingredients.](https://github.com/damong31/CS690-FinalProject/issues/10)
 
 ## UC5: Track Progress Toward Fitness Goals
 
-* [FR 5.1: The software will calculate weekly average intake.]()
-* [FR 5.2: Software can export progress reports.]()
+* [FR 5.1: The software will calculate weekly average intake.](https://github.com/damong31/CS690-FinalProject/issues/11)
+* [FR 5.2: Software can export progress reports.](https://github.com/damong31/CS690-FinalProject/issues/12)
 
 ## Prototype
 
