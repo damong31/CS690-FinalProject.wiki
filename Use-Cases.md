@@ -13,3 +13,13 @@
 
 * [FR 3.1: Application can calculate total calories and macros for every meal.](https://github.com/damong31/CS690-FinalProject/issues/6#issue-3951131661)
 * [NFR 3.1: Macro and calorie calculations must return totals within a few seconds.](https://github.com/damong31/CS690-FinalProject/issues/7#issue-3951134753)
+
+## UC4: Organize and View Recipes
+
+* FR4.1: Software allow users to create recipes.
+* FR4.2: The application allows editing recipe ingredients.
+
+## UC5: Track Progress Toward Fitness Goals
+
+* FR5.1: The software will calculate weekly average intake.
+* FR5.2: Software can export progress reports.
