@@ -164,4 +164,4 @@ Change the user information
 
 ### 13. Exit Application  
 
-Safely closes the program.
+Closes the program.
