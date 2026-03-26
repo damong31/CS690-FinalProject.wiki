@@ -16,9 +16,12 @@ All data is stored locally using `.txt` files.
 
 ### 1. Launching the Application  
 
+In terminal:
 - Set the working directory to MealPlannerApp `cd MealPlannerApp`
 - Run the program using `dotnet run` 
 
+Downloaded from zip:
+- Run the programming using `dotnet .\MealPlannerApp.dll`
 ---
 
 ## User Setup  
