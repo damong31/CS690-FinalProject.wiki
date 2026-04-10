@@ -48,7 +48,7 @@ This information is saved in the `userProfile.txt` file for tracking functions a
 
 ## Main Menu Options  
 
-![menu01](https://github.com/user-attachments/assets/016fa79e-7d66-412f-bd85-ae82e33a61a1)
+![menu02](https://github.com/user-attachments/assets/e218646d-bdce-4a50-8b84-df9097de9a8d)
 
 ### 1. View User Marco Goals
 
@@ -165,6 +165,18 @@ Change the user information
 
 ---
 
-### 13. Exit Application  
+### 13. Set Current Day 
+
+
+
+---
+
+### 14. View Current Day Meal Plan 
+
+
+
+---
+
+### 15. Exit Application  
 
 Closes the program.
