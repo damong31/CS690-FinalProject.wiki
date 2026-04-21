@@ -48,7 +48,8 @@ This information is saved in the `userProfile.txt` file for tracking functions a
 
 ## Main Menu Options  
 
-![menu02](https://github.com/user-attachments/assets/e218646d-bdce-4a50-8b84-df9097de9a8d)
+<img width="249" height="566" alt="menu03" src="https://github.com/user-attachments/assets/edff311b-c109-4547-8840-ac82a72ac3c4" />
+
 
 ### 1. View User Marco Goals
 
