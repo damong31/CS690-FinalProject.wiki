@@ -51,23 +51,50 @@ This information is saved in the `userProfile.txt` file for tracking functions a
 <img width="249" height="566" alt="menu03" src="https://github.com/user-attachments/assets/edff311b-c109-4547-8840-ac82a72ac3c4" />
 
 
+# Profile
+
 ### 1. View User Marco Goals
 
 View goals set by the user 
 
 ---
 
-### 2. Add Daily Food Entry
+### 2. Update Profile  
+
+Change the user information 
+
+---
+
+
+### 3. Set Current Day 
+
+---
+
+# Daily Tracking
+
+### 4. Add Daily Food Entry
 
 Add and confirm meals  
 
 ---
 
-### 3. View Daily Macro Summary
+### 5. Edit Daily Food Entry
+
+---
+
+### 6. Delete Daily Food Entry
+
+---
+
+### 7. View Daily Macro Summary
 
 Breakdown of the current day nutrients 
 
----
+--- 
+
+# Recipes
+
+### 8. View Recipes  
 
 Displays all saved recipes with:
 
@@ -78,20 +105,7 @@ Displays all saved recipes with:
 
 ---
 
-### 4. View Recipes  
-
-
-
-Displays all saved recipes with:
-
-- Name  
-- Category  
-- Calories  
-- Protein, Carbs, Fat  
-
----
-
-### 5. Add New Recipe  
+### 9. Add New Recipe  
 
 Allows you to create a new recipe.
 
@@ -108,7 +122,7 @@ The recipe is saved automatically to `recipes.txt`.
 
 ---
 
-### 6. Edit Recipe  
+### 10. Edit Recipe  
 
 Modify an existing recipe:
 
@@ -117,7 +131,7 @@ Modify an existing recipe:
 
 ---
 
-### 7. Delete Recipe  
+### 11. Delete Recipe  
 
 Remove a recipe from the storage:
 
@@ -125,7 +139,9 @@ Remove a recipe from the storage:
 
 ---
 
-### 8. Create Weekly Meal Plan  
+# Meal Planning
+
+### 12. Create Weekly Meal Plan  
 
 Plan meals for the week:
 
@@ -137,7 +153,7 @@ Saved in `weeklyMealPlan.txt`.
 
 ---
 
-### 9. Edit Weekly Meal Plan  
+### 13. Edit Weekly Meal Plan  
 
 Update your plan:
 
@@ -147,37 +163,27 @@ Update your plan:
 
 ---
 
-### 10. View Weekly Meal Plan  
+### 14. View Weekly Meal Plan  
 
 Displays your full weekly plan
 
 
 ---
 
-### 11. Generate Grocery List  
+
+### 15. View Current Day Meal Plan 
+ 
+
+---
+# Grocery
+
+### 16. Generate Grocery List  
 
 Makes a grocery list based on what is being used from in the meal plan
 
 ---
 
-### 12. Update Profile  
 
-Change the user information 
-
----
-
-### 13. Set Current Day 
-
-
-
----
-
-### 14. View Current Day Meal Plan 
-
-
-
----
-
-### 15. Exit Application  
+### 17. Exit Application  
 
 Closes the program.
